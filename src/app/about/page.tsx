@@ -12,7 +12,7 @@ export default function AboutPage() {
   return (
     <section className="py-[var(--section-spacing-y)]">
       <Container>
-        <h1 className="text-[length:var(--text-h1)] font-medium">About Us</h1>
+        <h1 className="text-heading-1">About Us</h1>
         <p className="mt-4 text-muted-foreground">
           Placeholder page. Content pending.
         </p>

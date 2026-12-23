@@ -15,9 +15,7 @@ export default function NotFound() {
   return (
     <section className="py-[var(--section-spacing-y)]">
       <Container>
-        <h1 className="text-[length:var(--text-h1)] font-medium">
-          Page not found
-        </h1>
+        <h1 className="text-heading-1">Page not found</h1>
         <p className="mt-4 text-muted-foreground">
           The page you requested could not be found.
         </p>

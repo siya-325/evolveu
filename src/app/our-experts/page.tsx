@@ -12,9 +12,7 @@ export default function OurExpertsPage() {
   return (
     <section className="py-[var(--section-spacing-y)]">
       <Container>
-        <h1 className="text-[length:var(--text-h1)] font-medium">
-          Our Experts
-        </h1>
+        <h1 className="text-heading-1">Our Experts</h1>
         <p className="mt-4 text-muted-foreground">
           Placeholder page. Content pending.
         </p>

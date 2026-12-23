@@ -13,9 +13,7 @@ export default function HomePage() {
   return (
     <section className="py-[var(--section-spacing-y)]">
       <Container>
-        <h1 className="text-[length:var(--text-h1)] font-medium">
-          {siteConfig.name}
-        </h1>
+        <h1 className="text-heading-1">{siteConfig.name}</h1>
         <p className="mt-4 text-muted-foreground">
           Project boilerplate placeholder. Approved design and content pending.
         </p>
