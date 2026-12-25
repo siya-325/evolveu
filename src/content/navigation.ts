@@ -1,21 +1,26 @@
 import type { NavigationConfig } from "@/types/content";
 
 /**
- * Preliminary route navigation for Phase 01 scaffolding.
- * Update once the final sitemap and navigation hierarchy are approved.
+ * Navigation configuration aligned with the approved Option A single-row
+ * editorial header (5 concise primary links + single primary CTA).
+ * Secondary pages remain accessible in the mobile menu and footer.
  */
 export const navigation: NavigationConfig = {
   primary: [
-    { label: "About", href: "/about/" },
     { label: "Areas of Care", href: "/areas-of-care/" },
     { label: "Who We Support", href: "/who-we-support/" },
     { label: "Our Approach", href: "/our-approach/" },
     { label: "Programmes", href: "/programmes/" },
-    { label: "Our Experts", href: "/our-experts/" },
-    { label: "Contact", href: "/contact/" },
+    { label: "About", href: "/about/" },
   ],
+  secondary: [{ label: "Our Experts", href: "/our-experts/" }],
+  cta: {
+    label: "Book Consultation",
+    href: "/contact/",
+  },
   footer: [
     { label: "About", href: "/about/" },
+    { label: "Our Experts", href: "/our-experts/" },
     { label: "Contact", href: "/contact/" },
     { label: "Privacy Policy", href: "/privacy-policy/" },
   ],

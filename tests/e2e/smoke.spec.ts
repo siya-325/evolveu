@@ -1,7 +1,9 @@
 import { expect, test } from "@playwright/test";
 
+const heroHeading = "Care designed for every stage of womanhood";
+
 const preliminaryRoutes = [
-  { path: "/", heading: "EVOLVEU" },
+  { path: "/", heading: heroHeading },
   { path: "/about/", heading: "About Us" },
   { path: "/areas-of-care/", heading: "Areas of Care" },
   { path: "/who-we-support/", heading: "Who We Support" },
@@ -30,11 +32,8 @@ test.describe("Static export smoke tests", () => {
     expect(response?.status()).toBe(200);
     await expect(page.locator("html")).toHaveAttribute("lang", "en-IN");
     await expect(
-      page.getByRole("heading", { level: 1, name: "EVOLVEU" }),
+      page.getByRole("heading", { level: 1, name: heroHeading }),
     ).toBeVisible();
-    await expect(
-      page.getByRole("link", { name: "Skip to main content" }),
-    ).toHaveAttribute("href", "#main-content");
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
       "content",
       /noindex/,

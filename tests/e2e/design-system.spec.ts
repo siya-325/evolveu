@@ -15,7 +15,7 @@ const viewports = [
 ] as const;
 
 test.describe("Design system foundation", () => {
-  test("loads local Belleza and Outfit fonts with zero external font requests", async ({
+  test("loads local Lora and Figtree fonts with zero external font requests", async ({
     page,
   }) => {
     const externalFontRequests: string[] = [];
@@ -47,10 +47,10 @@ test.describe("Design system foundation", () => {
 
     expect(externalFontRequests).toEqual([]);
     expect(
-      loadedFonts.some((font) => font.family.toLowerCase().includes("belleza")),
+      loadedFonts.some((font) => font.family.toLowerCase().includes("lora")),
     ).toBe(true);
     expect(
-      loadedFonts.some((font) => font.family.toLowerCase().includes("outfit")),
+      loadedFonts.some((font) => font.family.toLowerCase().includes("figtree")),
     ).toBe(true);
 
     const headingStyles = await page.evaluate(() => {
@@ -64,7 +64,7 @@ test.describe("Design system foundation", () => {
       };
     });
 
-    expect(headingStyles?.fontFamily.toLowerCase()).toContain("belleza");
+    expect(headingStyles?.fontFamily.toLowerCase()).toContain("lora");
     expect(headingStyles?.fontWeight).toBe("400");
     expect(headingStyles?.fontSynthesis).toBe("none");
   });
@@ -89,9 +89,9 @@ test.describe("Design system foundation", () => {
 
     expect(tokens.colorScheme).toBe("light");
     expect(["#fff", "#ffffff"]).toContain(tokens.background.toLowerCase());
-    expect(tokens.primary.toLowerCase()).toBe("#286f77");
-    expect(tokens.heading.toLowerCase()).toBe("#193b40");
-    expect(tokens.body.toLowerCase()).toBe("#4f5f63");
+    expect(tokens.primary.toLowerCase()).toBe("#357f85");
+    expect(tokens.heading.toLowerCase()).toBe("#1f3438");
+    expect(tokens.body.toLowerCase()).toBe("#4d5e61");
     expect(tokens.containerStandard).toBe("85rem");
     expect(tokens.containerWide).toBe("100rem");
   });
@@ -103,17 +103,17 @@ test.describe("Design system foundation", () => {
     expect(response?.status()).toBe(404);
   });
 
-  test("shows visible keyboard focus indicator on skip-to-content link", async ({
+  test("shows visible keyboard focus indicator on header logo link", async ({
     page,
   }) => {
     await page.goto("/");
     await page.keyboard.press("Tab");
 
-    const skipLink = page.getByRole("link", { name: "Skip to main content" });
-    await expect(skipLink).toBeFocused();
-    await expect(skipLink).toBeVisible();
+    const logoLink = page.getByRole("link", { name: "EVOLVEU home" }).first();
+    await expect(logoLink).toBeFocused();
+    await expect(logoLink).toBeVisible();
 
-    const outlineWidth = await skipLink.evaluate((element) =>
+    const outlineWidth = await logoLink.evaluate((element) =>
       parseFloat(getComputedStyle(element).outlineWidth),
     );
     expect(outlineWidth).toBeGreaterThanOrEqual(2);

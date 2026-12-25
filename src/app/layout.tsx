@@ -8,29 +8,34 @@ import { siteConfig } from "@/config/site";
 
 import "./globals.css";
 
-const belleza = localFont({
+const lora = localFont({
   src: [
     {
-      path: "../../public/fonts/belleza-latin-400.woff2",
-      weight: "400",
+      path: "../../public/fonts/lora-latin-variable.woff2",
+      weight: "400 700",
       style: "normal",
     },
+    {
+      path: "../../public/fonts/lora-italic-latin-variable.woff2",
+      weight: "400 700",
+      style: "italic",
+    },
   ],
-  variable: "--font-belleza",
+  variable: "--font-lora",
   display: "swap",
-  fallback: ["system-ui", "Arial", "sans-serif"],
-  adjustFontFallback: "Arial",
+  fallback: ["Georgia", "Times New Roman", "serif"],
+  adjustFontFallback: "Times New Roman",
 });
 
-const outfit = localFont({
+const figtree = localFont({
   src: [
     {
-      path: "../../public/fonts/outfit-latin-variable.woff2",
-      weight: "100 900",
+      path: "../../public/fonts/figtree-latin-variable.woff2",
+      weight: "300 900",
       style: "normal",
     },
   ],
-  variable: "--font-outfit",
+  variable: "--font-figtree",
   display: "swap",
   fallback: ["system-ui", "-apple-system", "Arial", "sans-serif"],
   adjustFontFallback: "Arial",
@@ -60,16 +65,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang={siteConfig.language}
-      className={`${belleza.variable} ${outfit.variable}`}
+      className={`${lora.variable} ${figtree.variable}`}
     >
       <body className="flex min-h-screen flex-col bg-background text-muted-slate antialiased">
         <AppProviders>
-          <a
-            href="#main-content"
-            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-sm focus:bg-primary focus:px-4 focus:py-2.5 focus:text-sm focus:font-medium focus:text-primary-foreground focus:outline-2 focus:outline-offset-2 focus:outline-ring"
-          >
-            Skip to main content
-          </a>
           <Header />
           <main id="main-content" className="flex-1">
             {children}

@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import {
   AlertTriangle,
+  ArrowRight,
+  ArrowUpRight,
+  Calendar,
   CheckCircle2,
   HeartPulse,
   Info,
@@ -33,32 +36,32 @@ export const metadata: Metadata = {
 
 const brandPalette = [
   {
-    name: "Evolve Blue (Provisional)",
+    name: "Evolve Blue (Verified)",
     token: "--brand-blue",
-    hex: "#449FA9",
+    hex: "#50A1A5",
     swatchClass: "bg-brand-blue",
-    note: "Decorative accent only (3.10:1 vs white). Verify against original logo.",
+    note: "Decorative accent only (3.01:1 vs white). Extracted from logo.png.",
   },
   {
-    name: "Evolve Green (Provisional)",
+    name: "Evolve Green (Verified)",
     token: "--brand-green",
-    hex: "#A5CD39",
+    hex: "#A4CE3A",
     swatchClass: "bg-brand-green",
-    note: "Secondary decorative accent (1.84:1 vs white). Verify against original logo.",
+    note: "Secondary decorative accent (1.83:1 vs white). Extracted from logo.png.",
   },
   {
-    name: "Deep Teal",
+    name: "Soft Coastal Teal",
     token: "--brand-deep-teal",
-    hex: "#286F77",
+    hex: "#357F85",
     swatchClass: "bg-deep-teal",
-    note: "Functional primary (5.78:1 vs white).",
+    note: "Functional primary (4.64:1 vs white). Use #2B696E for small text on tints.",
   },
   {
     name: "Dark Forest",
     token: "--brand-dark-forest",
-    hex: "#193B40",
+    hex: "#1F3438",
     swatchClass: "bg-dark-forest",
-    note: "Primary heading colour (12.06:1 vs white).",
+    note: "Crisp deep slate heading ink (13.07:1 vs white).",
   },
 ] as const;
 
@@ -73,58 +76,58 @@ const supportingPalette = [
   {
     name: "Soft Aqua",
     token: "--color-soft-aqua",
-    hex: "#F0F8F8",
+    hex: "#F4F9F9",
     swatchClass: "bg-soft-aqua border border-border",
-    note: "Alternative tinted section surface.",
+    note: "Airy mist tinted section surface.",
   },
   {
     name: "Soft Botanical",
     token: "--color-soft-botanical",
-    hex: "#F6F9EF",
+    hex: "#F6F9F0",
     swatchClass: "bg-soft-botanical border border-border",
     note: "Selective botanical-tinted surface.",
   },
   {
     name: "Off White",
     token: "--color-off-white",
-    hex: "#FAFBF9",
+    hex: "#FAFCFC",
     swatchClass: "bg-off-white border border-border",
-    note: "Neutral alternative surface.",
+    note: "Neutral airy alternative surface.",
   },
   {
     name: "Light Aqua",
     token: "--color-light-aqua",
-    hex: "#DCEFF0",
+    hex: "#E4F1F2",
     swatchClass: "bg-light-aqua border border-border",
-    note: "Supporting surface & accent.",
+    note: "Soft supporting surface & accent.",
   },
   {
     name: "Muted Slate",
     token: "--color-muted-slate",
-    hex: "#4F5F63",
+    hex: "#4D5E61",
     swatchClass: "bg-muted-slate",
-    note: "Primary body text (6.67:1 vs white).",
+    note: "Primary body text (6.80:1 vs white).",
   },
   {
     name: "Secondary Text",
     token: "--color-secondary-text",
-    hex: "#647477",
+    hex: "#617275",
     swatchClass: "bg-secondary-text",
-    note: "Supporting text (4.88:1 vs white; avoid on Light Aqua).",
+    note: "Supporting text (5.03:1 vs white; avoid on Light Aqua).",
   },
   {
     name: "Soft Border",
     token: "--color-soft-border",
-    hex: "#DCE7E8",
+    hex: "#DCE9EA",
     swatchClass: "bg-soft-border",
-    note: "Dividers and subtle structural borders.",
+    note: "Clean airy dividers and structural borders.",
   },
   {
     name: "Interactive Border",
     token: "--color-interactive-border",
-    hex: "#6E8589",
+    hex: "#6D8285",
     swatchClass: "bg-interactive-border",
-    note: "Accessible form/control boundary (3.28:1+ on all surfaces).",
+    note: "Accessible form/control boundary (3.51:1+ on all surfaces).",
   },
 ] as const;
 
@@ -211,15 +214,15 @@ export default function DesignSystemPreviewPage() {
       {/* Header Banner */}
       <section className="border-b border-border bg-surface-aqua section-space-compact">
         <Container>
-          <p className="text-eyebrow text-deep-teal">
+          <p className="text-eyebrow text-deep-teal-hover">
             Internal Technical Preview — Excluded From Production Build
           </p>
           <h1 className="mt-4 text-heading-1">
             EVOLVEU <span className="text-deep-teal">Design System</span>
           </h1>
           <p className="mt-4 max-w-[60ch] text-body-lg text-muted-slate">
-            Development-only reference verifying approved tokens, local Belleza
-            and Outfit webfonts, fluid typography, layout containers, spacing,
+            Development-only reference verifying approved tokens, local Lora and
+            Figtree webfonts, fluid typography, layout containers, spacing,
             surfaces, accessibility states, and shadcn/ui integration.
           </p>
         </Container>
@@ -316,30 +319,27 @@ export default function DesignSystemPreviewPage() {
       <section className="border-b border-border bg-surface-neutral section-space-standard">
         <Container>
           <p className="text-eyebrow text-deep-teal">02 / Typography System</p>
-          <h2 className="mt-3 text-heading-2">
-            Belleza &amp; Outfit Hierarchy
-          </h2>
+          <h2 className="mt-3 text-heading-2">Lora &amp; Figtree Hierarchy</h2>
           <p className="mt-4 max-w-[65ch] text-body text-muted-slate">
-            Belleza Regular 400 handles display and major headings with no
-            synthetic bold or italic styles. Editorial emphasis uses Deep Teal
-            colour, scale, and line breaks. Outfit handles functional headings,
-            body text, navigation, buttons, labels, and captions.
+            Lora (variable serif with native italic) handles display and major
+            headings. Editorial emphasis pairs native italic with Soft Coastal
+            Teal colour, scale, and line breaks. Figtree handles functional
+            headings, body text, navigation, buttons, labels, and captions.
           </p>
 
           <div className="mt-10 divide-y divide-border border-y border-border">
             <div className="py-8">
               <p className="text-caption text-secondary-text">
-                text-display · Belleza 400 · clamp(3rem → 6rem) · lh 1.05
+                text-display · Lora 400 · clamp(3rem → 6rem) · lh 1.05
               </p>
               <p className="mt-3 text-display text-dark-forest">
-                Whole-woman <span className="text-deep-teal">longevity</span>
+                Whole-woman <em className="text-deep-teal italic">longevity</em>
               </p>
             </div>
 
             <div className="py-8">
               <p className="text-caption text-secondary-text">
-                text-heading-1 · Belleza 400 · clamp(2.625rem → 4.75rem) · lh
-                1.08
+                text-heading-1 · Lora 400 · clamp(2.625rem → 4.75rem) · lh 1.08
               </p>
               <p className="mt-3 text-heading-1 text-dark-forest">
                 Integrated care across every stage
@@ -348,8 +348,7 @@ export default function DesignSystemPreviewPage() {
 
             <div className="py-8">
               <p className="text-caption text-secondary-text">
-                text-heading-2 · Belleza 400 · clamp(2.25rem → 3.625rem) · lh
-                1.14
+                text-heading-2 · Lora 400 · clamp(2.25rem → 3.625rem) · lh 1.14
               </p>
               <p className="mt-3 text-heading-2 text-dark-forest">
                 Four connected disciplines of wellbeing
@@ -358,8 +357,7 @@ export default function DesignSystemPreviewPage() {
 
             <div className="py-8">
               <p className="text-caption text-secondary-text">
-                text-heading-3 · Belleza 400 · clamp(1.625rem → 2.25rem) · lh
-                1.20
+                text-heading-3 · Lora 400 · clamp(1.625rem → 2.25rem) · lh 1.20
               </p>
               <p className="mt-3 text-heading-3 text-dark-forest">
                 Nutrition, physical wellness, medical care, emotional health
@@ -368,7 +366,7 @@ export default function DesignSystemPreviewPage() {
 
             <div className="py-6">
               <p className="text-caption text-secondary-text">
-                text-heading-4 · Outfit 500 · clamp(1.25rem → 1.5rem) · lh 1.32
+                text-heading-4 · Figtree 500 · clamp(1.25rem → 1.5rem) · lh 1.32
               </p>
               <p className="mt-2 text-heading-4 text-dark-forest">
                 Functional heading &amp; card-level title example
@@ -377,7 +375,7 @@ export default function DesignSystemPreviewPage() {
 
             <div className="py-6">
               <p className="text-caption text-secondary-text">
-                text-body-lg · Outfit 400 · clamp(1.125rem → 1.25rem) · lh 1.70
+                text-body-lg · Figtree 400 · clamp(1.125rem → 1.25rem) · lh 1.70
               </p>
               <p className="mt-2 max-w-[65ch] text-body-lg text-muted-slate">
                 Large introductory paragraph sample demonstrating comfortable
@@ -387,10 +385,10 @@ export default function DesignSystemPreviewPage() {
 
             <div className="py-6">
               <p className="text-caption text-secondary-text">
-                text-body · Outfit 400 · clamp(1rem → 1.125rem) · lh 1.70
+                text-body · Figtree 400 · clamp(1rem → 1.125rem) · lh 1.70
               </p>
               <p className="mt-2 max-w-[65ch] text-body text-muted-slate">
-                Standard body copy specimen using Outfit Regular with Muted
+                Standard body copy specimen using Figtree Regular with Muted
                 Slate foreground for clear contrast and calm editorial
                 readability.
               </p>
@@ -398,7 +396,7 @@ export default function DesignSystemPreviewPage() {
 
             <div className="py-6">
               <p className="text-caption text-secondary-text">
-                text-body-sm · Outfit 400 · clamp(0.875rem → 0.9375rem) · lh
+                text-body-sm · Figtree 400 · clamp(0.875rem → 0.9375rem) · lh
                 1.55
               </p>
               <p className="mt-2 text-body-sm text-muted-slate">
@@ -408,7 +406,7 @@ export default function DesignSystemPreviewPage() {
 
             <div className="py-6">
               <p className="text-caption text-secondary-text">
-                text-caption · Outfit 400 · 14px · lh 1.55
+                text-caption · Figtree 400 · 14px · lh 1.55
               </p>
               <p className="mt-2 text-caption text-secondary-text">
                 Caption or image attribution metadata in Secondary Text.
@@ -417,7 +415,7 @@ export default function DesignSystemPreviewPage() {
 
             <div className="py-6">
               <p className="text-caption text-secondary-text">
-                text-eyebrow · Outfit 500 · clamp(12px → 13px) · uppercase ·
+                text-eyebrow · Figtree 500 · clamp(12px → 13px) · uppercase ·
                 0.125em tracking
               </p>
               <p className="mt-2 text-eyebrow text-deep-teal">
@@ -428,31 +426,27 @@ export default function DesignSystemPreviewPage() {
 
           <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             <div className="border border-border bg-background p-5">
-              <p className="text-caption text-secondary-text">Belleza · 400</p>
+              <p className="text-caption text-secondary-text">
+                Lora · 400 &amp; Italic
+              </p>
               <p className="mt-2 font-heading text-3xl text-dark-forest">
-                Aa Bb Cc 123
+                Aa <em className="italic">Bb</em> Cc 123
               </p>
             </div>
             <div className="border border-border bg-background p-5">
-              <p className="text-caption text-secondary-text">
-                Outfit · 400 Regular
-              </p>
+              <p className="text-caption text-secondary-text">Figtree · 400</p>
               <p className="mt-2 font-body text-2xl font-normal text-dark-forest">
                 Aa Bb Cc 123
               </p>
             </div>
             <div className="border border-border bg-background p-5">
-              <p className="text-caption text-secondary-text">
-                Outfit · 500 Medium
-              </p>
+              <p className="text-caption text-secondary-text">Figtree · 500</p>
               <p className="mt-2 font-body text-2xl font-medium text-dark-forest">
                 Aa Bb Cc 123
               </p>
             </div>
             <div className="border border-border bg-background p-5">
-              <p className="text-caption text-secondary-text">
-                Outfit · 600 Semibold
-              </p>
+              <p className="text-caption text-secondary-text">Figtree · 600</p>
               <p className="mt-2 font-body text-2xl font-semibold text-dark-forest">
                 Aa Bb Cc 123
               </p>
@@ -536,19 +530,19 @@ export default function DesignSystemPreviewPage() {
               <p className="text-body-sm font-medium text-dark-forest">
                 surface-aqua
               </p>
-              <p className="text-caption text-secondary-text">#F0F8F8</p>
+              <p className="text-caption text-secondary-text">#F4F9F9</p>
             </div>
             <div className="border border-border bg-surface-botanical p-6">
               <p className="text-body-sm font-medium text-dark-forest">
                 surface-botanical
               </p>
-              <p className="text-caption text-secondary-text">#F6F9EF</p>
+              <p className="text-caption text-secondary-text">#F6F9F0</p>
             </div>
             <div className="border border-border bg-surface-neutral p-6">
               <p className="text-body-sm font-medium text-dark-forest">
                 surface-neutral
               </p>
-              <p className="text-caption text-secondary-text">#FAFBF9</p>
+              <p className="text-caption text-secondary-text">#FAFCFC</p>
             </div>
           </div>
 
@@ -637,22 +631,75 @@ export default function DesignSystemPreviewPage() {
           <Separator className="my-10" />
 
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
-            <div className="space-y-6">
-              <h3 className="text-heading-4">
-                Buttons &amp; Focus Indicators (Base shadcn/ui — Phase 03
-                styling pending)
-              </h3>
-              <div className="flex flex-wrap gap-3">
-                <Button>Primary</Button>
-                <Button variant="secondary">Secondary</Button>
-                <Button variant="outline">Outline</Button>
-                <Button variant="ghost">Ghost</Button>
-                <Button variant="link">Link</Button>
-                <Button variant="destructive">Destructive</Button>
-                <Button disabled>Disabled</Button>
+            <div className="space-y-8">
+              <div className="space-y-4">
+                <h3 className="text-heading-4">Button Variants</h3>
+                <div className="flex flex-wrap items-center gap-3">
+                  <Button>Primary</Button>
+                  <Button variant="secondary">Secondary</Button>
+                  <Button variant="outline">Outline</Button>
+                  <Button variant="ghost">Ghost</Button>
+                  <Button variant="link">
+                    Editorial link
+                    <ArrowUpRight strokeWidth={1.75} aria-hidden="true" />
+                  </Button>
+                  <Button variant="destructive">Destructive</Button>
+                  <Button disabled>Disabled</Button>
+                </div>
               </div>
 
               <div className="space-y-4">
+                <h3 className="text-heading-4">Button Sizes</h3>
+                <div className="flex flex-wrap items-center gap-3">
+                  <Button size="sm">Small (36px)</Button>
+                  <Button size="default">Default (44px)</Button>
+                  <Button size="lg">Large (52px)</Button>
+                </div>
+              </div>
+
+              <div className="space-y-4">
+                <h3 className="text-heading-4">
+                  With Icons &amp; Circular Icon Controls
+                </h3>
+                <div className="flex flex-wrap items-center gap-3">
+                  <Button>
+                    Book consultation
+                    <ArrowRight strokeWidth={1.75} aria-hidden="true" />
+                  </Button>
+                  <Button variant="outline">
+                    <Calendar strokeWidth={1.75} aria-hidden="true" />
+                    Schedule call
+                  </Button>
+                  <Button variant="secondary" size="lg">
+                    Explore care
+                    <ArrowUpRight strokeWidth={1.75} aria-hidden="true" />
+                  </Button>
+                  <Button
+                    size="icon-sm"
+                    variant="outline"
+                    aria-label="Next item (small)"
+                  >
+                    <ArrowRight strokeWidth={1.75} aria-hidden="true" />
+                  </Button>
+                  <Button
+                    size="icon"
+                    variant="outline"
+                    aria-label="Next item (default)"
+                  >
+                    <ArrowRight strokeWidth={1.75} aria-hidden="true" />
+                  </Button>
+                  <Button
+                    size="icon-lg"
+                    variant="default"
+                    aria-label="Explore (large)"
+                  >
+                    <ArrowUpRight strokeWidth={1.75} aria-hidden="true" />
+                  </Button>
+                </div>
+              </div>
+
+              <div className="space-y-4">
+                <h3 className="text-heading-4">Form Primitives</h3>
                 <div className="space-y-2">
                   <Label htmlFor="ds-input">Input specimen</Label>
                   <Input id="ds-input" placeholder="Tab here to test focus" />

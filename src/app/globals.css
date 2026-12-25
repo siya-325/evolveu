@@ -6,8 +6,9 @@
  * EVOLVEU Design System Foundation (Phase 02)
  * Light mode exclusively. No dark mode or theme switching is supported.
  *
- * Brand blue (#449FA9) and brand green (#A5CD39) are provisional approximations
- * pending verification against the original EVOLVEU logo asset.
+ * Brand blue (#50A1A5) and brand green (#A4CE3A) are verified from
+ * public/images/brand/logo/logo.png. Functional UI uses Soft Coastal Teal
+ * (#357F85 primary, #2B696E hover/text on tints) and deep slate ink (#1F3438).
  */
 
 @theme inline {
@@ -106,26 +107,26 @@
 
   /* -------------------------------------------------------------------------
    * 1. Raw Brand Palette
-   *    Provisional brand accents pending verification against original logo.
+   *    Verified from public/images/brand/logo/logo.png.
    * ------------------------------------------------------------------------- */
-  --brand-blue: #449fa9;
-  --brand-green: #a5cd39;
-  --brand-deep-teal: #286f77;
-  --brand-deep-teal-hover: #205b61;
-  --brand-dark-forest: #193b40;
+  --brand-blue: #50a1a5;
+  --brand-green: #a4ce3a;
+  --brand-deep-teal: #357f85;
+  --brand-deep-teal-hover: #2b696e;
+  --brand-dark-forest: #1f3438;
 
   /* -------------------------------------------------------------------------
    * 2. Neutral & Supporting Palette
    * ------------------------------------------------------------------------- */
   --color-white: #ffffff;
-  --color-soft-aqua: #f0f8f8;
-  --color-soft-botanical: #f6f9ef;
-  --color-off-white: #fafbf9;
-  --color-muted-slate: #4f5f63;
-  --color-secondary-text: #647477;
-  --color-soft-border: #dce7e8;
-  --color-light-aqua: #dceff0;
-  --color-interactive-border: #6e8589;
+  --color-soft-aqua: #f4f9f9;
+  --color-soft-botanical: #f6f9f0;
+  --color-off-white: #fafcfc;
+  --color-muted-slate: #4d5e61;
+  --color-secondary-text: #617275;
+  --color-soft-border: #dce9ea;
+  --color-light-aqua: #e4f1f2;
+  --color-interactive-border: #6d8285;
 
   /* -------------------------------------------------------------------------
    * 3. Semantic Brand, Surface & Text Tokens
@@ -193,11 +194,11 @@
 
   /* -------------------------------------------------------------------------
    * 5. Typography Tokens
-   *    --font-belleza and --font-outfit are injected via next/font/local.
+   *    --font-lora and --font-figtree are injected via next/font/local.
    * ------------------------------------------------------------------------- */
-  --font-heading-family: var(--font-belleza), system-ui, Arial, sans-serif;
+  --font-heading-family: var(--font-lora), Georgia, "Times New Roman", serif;
   --font-body-family:
-    var(--font-outfit), system-ui, -apple-system, Arial, sans-serif;
+    var(--font-figtree), system-ui, -apple-system, Arial, sans-serif;
 
   /* Fluid type scale (interpolates smoothly between 375px and 1440px) */
   --font-size-display: clamp(
@@ -246,7 +247,7 @@
     0.728rem + 0.0939vw,
     0.8125rem
   ); /* 12px -> 13px */
-  --font-size-nav: 1rem; /* 16px mobile, 15px desktop */
+  --font-size-nav: 1rem; /* 16px */
   --font-size-button: 0.9375rem; /* 15px */
 
   /* Line heights */
@@ -316,11 +317,11 @@
   --border-width: 1px;
 
   --elevation-none: 0 0 #0000;
-  --elevation-xs: 0 1px 2px 0 rgb(25 59 64 / 0.04);
+  --elevation-xs: 0 1px 2px 0 rgb(31 52 56 / 0.04);
   --elevation-sm:
-    0 2px 8px -2px rgb(25 59 64 / 0.06), 0 1px 2px -1px rgb(25 59 64 / 0.04);
+    0 2px 8px -2px rgb(31 52 56 / 0.06), 0 1px 2px -1px rgb(31 52 56 / 0.04);
   --elevation-md:
-    0 8px 24px -6px rgb(25 59 64 / 0.08), 0 2px 6px -2px rgb(25 59 64 / 0.04);
+    0 8px 24px -6px rgb(31 52 56 / 0.08), 0 2px 6px -2px rgb(31 52 56 / 0.04);
 
   /* Timing constants (motion language deferred to Phase 05) */
   --duration-fast: 150ms;
@@ -346,7 +347,6 @@
   :root {
     --page-gutter-x: 3rem; /* 48px small desktop */
     --grid-gap: 2rem; /* 32px desktop */
-    --font-size-nav: 0.9375rem; /* 15px desktop */
   }
 }
 
@@ -373,7 +373,6 @@
   font-family: var(--font-heading-family);
   font-size: var(--font-size-display);
   font-weight: 400;
-  font-style: normal;
   font-synthesis: none;
   line-height: var(--leading-display);
   letter-spacing: var(--tracking-display);
@@ -383,7 +382,6 @@
   font-family: var(--font-heading-family);
   font-size: var(--font-size-h1);
   font-weight: 400;
-  font-style: normal;
   font-synthesis: none;
   line-height: var(--leading-h1);
   letter-spacing: var(--tracking-h1);
@@ -393,7 +391,6 @@
   font-family: var(--font-heading-family);
   font-size: var(--font-size-h2);
   font-weight: 400;
-  font-style: normal;
   font-synthesis: none;
   line-height: var(--leading-h2);
   letter-spacing: var(--tracking-h2);
@@ -403,7 +400,6 @@
   font-family: var(--font-heading-family);
   font-size: var(--font-size-h3);
   font-weight: 400;
-  font-style: normal;
   font-synthesis: none;
   line-height: var(--leading-h3);
   letter-spacing: var(--tracking-h3);
@@ -520,7 +516,6 @@
   h3 {
     font-family: var(--font-heading-family);
     font-weight: 400;
-    font-style: normal;
     font-synthesis: none;
     color: var(--text-heading);
   }

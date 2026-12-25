@@ -40,7 +40,7 @@ The website should feel:
 
 Visual identity is established primarily through:
 
-- **Typography** — pairing **Belleza** (editorial display & headings) with **Outfit** (clean, approachable supporting typography)
+- **Typography** — pairing **Lora** (warm editorial serif with native italic) with **Figtree** (crisp, approachable supporting typography)
 - **Authentic, high-quality photography** (direction pending Phase 04)
 - **Intentional whitespace** — predominantly white surfaces with generous vertical rhythm
 - **Editorial compositions** — balanced symmetry and selective asymmetry
@@ -51,14 +51,14 @@ Visual identity is established primarily through:
 ## 3. White-Dominant Surface Approach
 
 - White (`#FFFFFF`) must remain the dominant visual colour.
-- Soft Aqua (`#F0F8F8`), Soft Botanical (`#F6F9EF`), and Off White (`#FAFBF9`) introduce subtle rhythm between selected sections rather than boxing every section in a different tint.
-- Blue (`#286F77` functional / `#449FA9` brand accent) serves as the primary brand accent.
-- Green (`#A5CD39` brand accent) is used sparingly as a secondary accent and never dominates layouts.
+- Soft Aqua (`#F4F9F9`), Soft Botanical (`#F6F9F0`), and Off White (`#FAFCFC`) introduce subtle rhythm between selected sections rather than boxing every section in a different tint.
+- Blue (`#357F85` functional Soft Coastal Teal / `#50A1A5` brand accent) serves as the primary brand accent.
+- Green (`#A4CE3A` brand accent) is used sparingly as a secondary accent and never dominates layouts.
 
 ## 4. Typography-Led & Photography-Led Design
 
-- Large editorial headlines carry emotional tone and authority using **Belleza Regular 400**.
-- Because Belleza has no native italic or bold variant, emphasis uses **Deep Teal colour**, deliberate **line breaks**, **scale**, and **composition** — never synthetic bold/italic.
+- Large editorial headlines carry warmth and authority using **Lora** (with native italic available for subtle single-word emphasis).
+- Pair italic emphasis with **Soft Coastal Teal colour**, deliberate **line breaks**, **scale**, and **composition** — never synthetic bold/italic (`font-synthesis: none`).
 - Photography (final art direction deferred to Phase 04) should complement editorial compositions with authentic, human warmth rather than stock hospital imagery.
 
 ## 5. Approved Visual Restrictions & Prohibited Patterns

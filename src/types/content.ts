@@ -6,7 +6,9 @@ export interface NavItem {
 
 export interface NavigationConfig {
   readonly primary: readonly NavItem[];
+  readonly secondary: readonly NavItem[];
   readonly footer: readonly NavItem[];
+  readonly cta: NavItem;
 }
 
 export interface ServiceItem {
