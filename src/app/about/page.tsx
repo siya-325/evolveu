@@ -51,7 +51,7 @@ export default function AboutPage() {
         eyebrow="About EVOLVEU"
         headingLines={["Built around the", "woman behind the symptoms."]}
         description="An integrated women's health, wellness, and longevity platform bringing warmth, credibility, and personal attention to every stage."
-        secondaryCta={{ label: "Our approach", href: "/our-approach/" }}
+        secondaryCta={{ label: "Our experts", href: "/our-experts/" }}
       />
       <FaqSection
         items={aboutFaqs}

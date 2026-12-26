@@ -9,16 +9,17 @@ export const navigation: NavigationConfig = {
   primary: [
     { label: "Areas of Care", href: "/areas-of-care/" },
     { label: "Who We Support", href: "/who-we-support/" },
-    { label: "Our Approach", href: "/our-approach/" },
     { label: "Programmes", href: "/programmes/" },
+    { label: "Our Experts", href: "/our-experts/" },
     { label: "About", href: "/about/" },
   ],
-  secondary: [{ label: "Our Experts", href: "/our-experts/" }],
+  secondary: [],
   cta: {
     label: "Book Consultation",
     href: "/contact/",
   },
   footer: [
+    { label: "Home", href: "/" },
     { label: "About", href: "/about/" },
     { label: "Our Experts", href: "/our-experts/" },
     { label: "Contact", href: "/contact/" },
@@ -34,7 +35,6 @@ export const staticRoutes: readonly string[] = [
   "/about/",
   "/areas-of-care/",
   "/who-we-support/",
-  "/our-approach/",
   "/programmes/",
   "/our-experts/",
   "/contact/",

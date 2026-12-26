@@ -66,7 +66,7 @@ export function FaqSection({
   items = defaultHomeFaqs,
   headingLines = ["Questions,", "clearly answered."],
   intro = "A few things women often ask before beginning connected care with EVOLVEU.",
-  secondaryCta = { label: "Our approach", href: "/our-approach/" },
+  secondaryCta = { label: "Areas of care", href: "/areas-of-care/" },
   className,
   headingId = "faq-heading",
 }: FaqSectionProps) {

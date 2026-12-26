@@ -56,7 +56,7 @@ export default function ProgrammesPage() {
       <FaqSection
         items={programmesFaqs}
         intro="Key questions about choosing and beginning an EVOLVEU pathway."
-        secondaryCta={{ label: "Our approach", href: "/our-approach/" }}
+        secondaryCta={{ label: "Who we support", href: "/who-we-support/" }}
         className="bg-surface-neutral"
       />
       <FinalCtaSection />

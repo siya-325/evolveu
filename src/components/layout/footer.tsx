@@ -20,15 +20,15 @@ const footerLinkColumns = [
     links: [
       { label: "Areas of Care", href: "/areas-of-care/" },
       { label: "Who We Support", href: "/who-we-support/" },
-      { label: "Our Approach", href: "/our-approach/" },
+      { label: "Programmes", href: "/programmes/" },
     ],
   },
   {
     heading: "Explore",
     links: [
-      { label: "Programmes", href: "/programmes/" },
-      { label: "About", href: "/about/" },
+      { label: "Home", href: "/" },
       { label: "Our Experts", href: "/our-experts/" },
+      { label: "About", href: "/about/" },
     ],
   },
 ] as const;
