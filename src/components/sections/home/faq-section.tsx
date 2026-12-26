@@ -9,11 +9,24 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
-interface HomeFaqItem {
+export interface FaqEntry {
   readonly id: string;
   readonly question: string;
   readonly answer: string;
+}
+
+export interface FaqSectionProps {
+  readonly items?: readonly FaqEntry[];
+  readonly headingLines?: readonly [string, string];
+  readonly intro?: string;
+  readonly secondaryCta?: {
+    readonly label: string;
+    readonly href: string;
+  };
+  readonly className?: string;
+  readonly headingId?: string;
 }
 
 /**
@@ -21,7 +34,7 @@ interface HomeFaqItem {
  * (docs/01-creative-direction.md). Review and replace with final
  * client-approved wording before launch (see AGENTS.md Rule #20).
  */
-const homeFaqs: readonly HomeFaqItem[] = [
+const defaultHomeFaqs: readonly FaqEntry[] = [
   {
     id: "connected-approach",
     question:
@@ -49,27 +62,33 @@ const homeFaqs: readonly HomeFaqItem[] = [
   },
 ];
 
-export function FaqSection() {
+export function FaqSection({
+  items = defaultHomeFaqs,
+  headingLines = ["Questions,", "clearly answered."],
+  intro = "A few things women often ask before beginning connected care with EVOLVEU.",
+  secondaryCta = { label: "Our approach", href: "/our-approach/" },
+  className,
+  headingId = "faq-heading",
+}: FaqSectionProps) {
   return (
     <section
-      aria-labelledby="faq-heading"
-      className="bg-surface-default py-16 sm:py-20 lg:py-24"
+      aria-labelledby={headingId}
+      className={cn("bg-surface-default py-16 sm:py-20 lg:py-24", className)}
     >
       <Container>
         <div className="mx-auto grid max-w-[77.5rem] grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14 xl:gap-16">
           {/* Left Column: Heading, Intro & Actions */}
           <div className="lg:sticky lg:top-28 lg:col-span-5 lg:self-start">
             <h2
-              id="faq-heading"
+              id={headingId}
               className="text-heading-2 leading-[1.08] font-medium tracking-[-0.02em] text-charcoal"
             >
-              <span className="block">Questions,</span>
-              <span className="block">clearly answered.</span>
+              <span className="block">{headingLines[0]}</span>
+              <span className="block">{headingLines[1]}</span>
             </h2>
 
             <p className="mt-4 max-w-[24rem] text-body-sm leading-[1.65] text-muted-slate">
-              A few things women often ask before beginning connected care with
-              EVOLVEU.
+              {intro}
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3 sm:mt-8">
@@ -77,23 +96,23 @@ export function FaqSection() {
                 <Link href="/contact/">Book Consultation</Link>
               </Button>
               <Button asChild variant="outline" size="default">
-                <Link href="/our-approach/">
-                  <span>Our approach</span>
+                <Link href={secondaryCta.href}>
+                  <span>{secondaryCta.label}</span>
                   <ArrowRight aria-hidden="true" strokeWidth={1.5} />
                 </Link>
               </Button>
             </div>
           </div>
 
-          {/* Right Column: 4 Q&A Accordion */}
+          {/* Right Column: Q&A Accordion */}
           <div className="lg:col-span-7">
             <Accordion
               type="single"
               collapsible
-              defaultValue={homeFaqs[0].id}
+              defaultValue={items[0]?.id}
               className="w-full"
             >
-              {homeFaqs.map((item, index) => (
+              {items.map((item, index) => (
                 <AccordionItem
                   key={item.id}
                   value={item.id}
