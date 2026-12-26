@@ -33,7 +33,7 @@ export function AreasOfCareDisciplinesSection() {
                   id={area.slug}
                   className="group flex scroll-mt-24 flex-col"
                 >
-                  {/* Sharp 4:3 photograph */}
+                  {/* Framed photograph focused on each discipline's main subject across all viewports */}
                   {area.imageSrc ? (
                     <div className="overflow-hidden bg-surface-neutral">
                       <Image
@@ -42,7 +42,10 @@ export function AreasOfCareDisciplinesSection() {
                         width={864}
                         height={1152}
                         sizes="(min-width: 1024px) 44vw, 92vw"
-                        className="aspect-[4/3] h-auto w-full object-cover object-top transition-transform duration-500 ease-out select-none group-hover:scale-[1.02]"
+                        style={{
+                          objectPosition: area.imagePosition ?? "50% 50%",
+                        }}
+                        className="aspect-[6/5] h-auto w-full object-cover transition-transform duration-500 ease-out select-none group-hover:scale-[1.02]"
                       />
                     </div>
                   ) : null}

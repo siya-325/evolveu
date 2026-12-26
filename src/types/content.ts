@@ -21,6 +21,7 @@ export interface ServiceItem {
   readonly category?: string;
   readonly imageSrc?: string;
   readonly imageAlt?: string;
+  readonly imagePosition?: string;
   readonly focusAreas?: readonly string[];
   readonly ctaLabel?: string;
   readonly ctaHref?: string;

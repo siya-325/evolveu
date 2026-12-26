@@ -21,6 +21,7 @@ export const services: readonly ServiceItem[] = [
     imageSrc: "/images/home/pillar-nutrition.webp",
     imageAlt:
       "Hands in white linen sleeves holding a ceramic bowl of yogurt, fresh berries, figs, granola, and seeds by a sunlit window",
+    imagePosition: "50% 54%",
     focusAreas: [
       "Hormonal & cycle nutrition",
       "Gut & digestive balance",
@@ -42,6 +43,7 @@ export const services: readonly ServiceItem[] = [
     imageSrc: "/images/home/pillar-physical.webp",
     imageAlt:
       "Woman in soft-sage activewear performing a morning mobility lunge stretch on a pale mat inside a sunlit studio",
+    imagePosition: "50% 50%",
     focusAreas: [
       "Functional strength & stability",
       "Mobility & joint comfort",
@@ -63,6 +65,7 @@ export const services: readonly ServiceItem[] = [
     imageSrc: "/images/home/pillar-medical.webp",
     imageAlt:
       "Female physician in a tailored white coat consulting calmly with a patient across a sunlit pale oak desk",
+    imagePosition: "50% 78%",
     focusAreas: [
       "Comprehensive symptom review",
       "Preventive health evaluation",
@@ -84,6 +87,7 @@ export const services: readonly ServiceItem[] = [
     imageSrc: "/images/home/pillar-mental.webp",
     imageAlt:
       "Woman seated peacefully in a sunlit cream armchair holding a clear glass of herbal tea near sheer window curtains",
+    imagePosition: "50% 60%",
     focusAreas: [
       "Stress & nervous-system care",
       "Emotional transition support",
