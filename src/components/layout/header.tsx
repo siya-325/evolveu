@@ -71,11 +71,9 @@ export function Header() {
   return (
     <header
       className={cn(
-        "top-0 right-0 left-0 z-40 border-b transition-[translate,background-color,border-color] duration-300 ease-out has-[:focus-visible]:translate-y-0",
+        "top-0 right-0 left-0 z-40 transition-[translate,background-color] duration-300 ease-out has-[:focus-visible]:translate-y-0",
         isHome ? "fixed" : "sticky",
-        isTransparent
-          ? "border-transparent bg-transparent"
-          : "border-border bg-background",
+        isTransparent ? "bg-transparent" : "bg-background",
         isVisible || mobileMenuOpen ? "translate-y-0" : "-translate-y-full",
       )}
     >
