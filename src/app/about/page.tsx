@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { AboutHero } from "@/components/sections/about/about-hero";
 import { ConnectedCareSection } from "@/components/sections/about/connected-care-section";
+import { OurStandSection } from "@/components/sections/about/our-stand-section";
 import {
   FaqSection,
   type FaqEntry,
@@ -50,6 +51,7 @@ export default function AboutPage() {
     <>
       <AboutHero />
       <ConnectedCareSection />
+      <OurStandSection />
       <FaqSection
         items={aboutFaqs}
         intro="A quick look at what shapes EVOLVEU and how we work."
