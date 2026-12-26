@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { Container } from "@/components/layout/container";
@@ -10,29 +11,37 @@ export function FinalCtaSection() {
       className="bg-background py-14 sm:py-20 lg:py-24"
     >
       <Container>
-        {/*
-         * Phase 04 background photography slot:
-         * Image generation (gemini-nano-banana-3) returned HTTP 503.
-         * Optional future asset can be placed at public/images/home/final-cta-linen.webp.
-         */}
-        <div className="mx-auto max-w-[77.5rem] rounded-xl bg-dark-forest px-6 py-16 text-center sm:px-12 sm:py-20 lg:px-16 lg:py-24">
-          <h2
-            id="final-cta-heading"
-            className="mx-auto max-w-[44rem] text-heading-1 font-heading leading-[1.08] font-medium tracking-[-0.02em] text-white"
-          >
-            Ready to feel at
-            <br />
-            home in your body?
-          </h2>
+        <div className="relative isolate mx-auto max-w-[77.5rem] overflow-hidden rounded-xl border border-soft-border bg-surface-aqua px-6 py-20 text-center sm:px-12 sm:py-24 lg:px-16 lg:py-28">
+          <Image
+            src="/images/home/final-cta-flatlay.webp"
+            alt=""
+            fill
+            sizes="(min-width: 1408px) 1240px, (min-width: 1024px) calc(100vw - 96px), (min-width: 768px) calc(100vw - 64px), (min-width: 640px) calc(100vw - 48px), calc(100vw - 40px)"
+            aria-hidden="true"
+            className="pointer-events-none object-cover object-center select-none"
+          />
 
-          <div className="mt-9 flex justify-center sm:mt-11">
-            <Button
-              asChild
-              size="lg"
-              className="bg-white text-charcoal hover:bg-white/90 focus-visible:outline-white active:bg-white/80"
+          {/* Subtle veil on smaller viewports so edge bowls stay soft behind centered text */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-surface-aqua/50 lg:hidden"
+          />
+
+          <div className="relative z-10">
+            <h2
+              id="final-cta-heading"
+              className="mx-auto max-w-[40rem] font-heading text-heading-1 leading-[1.08] font-medium tracking-[-0.02em] text-charcoal"
             >
-              <Link href="/contact/">Book Consultation</Link>
-            </Button>
+              Ready to feel at
+              <br />
+              home in your body?
+            </h2>
+
+            <div className="mt-9 flex justify-center sm:mt-11">
+              <Button asChild size="lg">
+                <Link href="/contact/">Book Consultation</Link>
+              </Button>
+            </div>
           </div>
         </div>
       </Container>
