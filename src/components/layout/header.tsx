@@ -32,7 +32,11 @@ function isActiveRoute(pathname: string, href: string): boolean {
 
 function hasTransparentHeroRoute(pathname: string): boolean {
   const normalizedPath = pathname.endsWith("/") ? pathname : `${pathname}/`;
-  return normalizedPath === "/" || normalizedPath === "/areas-of-care/";
+  return (
+    normalizedPath === "/" ||
+    normalizedPath === "/areas-of-care/" ||
+    normalizedPath === "/about/"
+  );
 }
 
 export function Header() {

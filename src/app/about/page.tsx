@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 
+import { AboutHero } from "@/components/sections/about/about-hero";
 import {
   FaqSection,
   type FaqEntry,
 } from "@/components/sections/home/faq-section";
 import { FinalCtaSection } from "@/components/sections/home/final-cta-section";
-import { PageHero } from "@/components/sections/shared/page-hero";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createPageMetadata({
@@ -47,12 +47,7 @@ const aboutFaqs: readonly FaqEntry[] = [
 export default function AboutPage() {
   return (
     <>
-      <PageHero
-        eyebrow="About EVOLVEU"
-        headingLines={["Built around the", "woman behind the symptoms."]}
-        description="An integrated women's health, wellness, and longevity platform bringing warmth, credibility, and personal attention to every stage."
-        secondaryCta={{ label: "Our experts", href: "/our-experts/" }}
-      />
+      <AboutHero />
       <FaqSection
         items={aboutFaqs}
         intro="A quick look at what shapes EVOLVEU and how we work."
