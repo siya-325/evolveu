@@ -35,7 +35,8 @@ function hasTransparentHeroRoute(pathname: string): boolean {
   return (
     normalizedPath === "/" ||
     normalizedPath === "/areas-of-care/" ||
-    normalizedPath === "/about/"
+    normalizedPath === "/about/" ||
+    normalizedPath === "/contact/"
   );
 }
 

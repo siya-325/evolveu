@@ -1,22 +1,13 @@
 import type { Metadata } from "next";
 
-import { Container } from "@/components/layout/container";
+import { ContactHero } from "@/components/sections/contact/contact-hero";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Contact",
+  title: "Contact Us",
   path: "/contact/",
 });
 
 export default function ContactPage() {
-  return (
-    <section className="py-[var(--section-spacing-y)]">
-      <Container>
-        <h1 className="text-heading-1">Contact</h1>
-        <p className="mt-4 text-muted-foreground">
-          Placeholder page. Contact details and enquiry flow pending.
-        </p>
-      </Container>
-    </section>
-  );
+  return <ContactHero />;
 }
