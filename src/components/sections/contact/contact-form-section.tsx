@@ -129,7 +129,7 @@ export function ContactFormSection() {
               follow up with next steps.
             </p>
 
-            <dl className="mt-10 divide-y divide-soft-border border-y border-soft-border">
+            <dl className="mt-10 divide-y divide-soft-border">
               <div className="flex items-start gap-3.5 py-4">
                 <Mail
                   className="mt-0.5 size-4 shrink-0 text-muted-slate"
@@ -272,6 +272,10 @@ export function ContactFormSection() {
                 noValidate
                 className="space-y-6"
               >
+                <p className="text-heading-3 font-heading leading-[1.22] font-medium tracking-[-0.012em] text-charcoal">
+                  Tell us how we can help.
+                </p>
+
                 {/* Full Name */}
                 <div className="space-y-2">
                   <Label
