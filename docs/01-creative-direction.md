@@ -40,7 +40,7 @@ The website should feel:
 
 Visual identity is established primarily through:
 
-- **Typography** — pairing **Lora** (warm editorial serif with native italic) with **Figtree** (crisp, approachable supporting typography)
+- **Typography** — pairing **Lora** (warm editorial serif, upright only — no italic) with **Figtree** (crisp, approachable supporting typography, upright only)
 - **Authentic, high-quality photography** (direction pending Phase 04)
 - **Intentional whitespace** — predominantly white surfaces with generous vertical rhythm
 - **Editorial compositions** — balanced symmetry and selective asymmetry
@@ -57,8 +57,9 @@ Visual identity is established primarily through:
 
 ## 4. Typography-Led & Photography-Led Design
 
-- Large editorial headlines carry warmth and authority using **Lora** (with native italic available for subtle single-word emphasis).
-- Pair italic emphasis with **Soft Coastal Teal colour**, deliberate **line breaks**, **scale**, and **composition** — never synthetic bold/italic (`font-synthesis: none`).
+- Large editorial headlines carry warmth and authority using **Lora** (strictly upright — **no italic** anywhere on the site).
+- All text site-wide uses **dark/black ink or grey tones only** (`Dark Forest` `#1F3438`, `Muted Slate` `#4D5E61`, `Secondary Text` `#617275`) — **never coloured accent text** (teal, blue, or green).
+- Establish emphasis exclusively through deliberate **line breaks**, **scale**, **spacing**, and **editorial composition** — never italics, coloured highlight words, or synthetic bold/italic (`font-synthesis: none`).
 - Photography (final art direction deferred to Phase 04) should complement editorial compositions with authentic, human warmth rather than stock hospital imagery.
 
 ## 5. Approved Visual Restrictions & Prohibited Patterns

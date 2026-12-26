@@ -22,22 +22,24 @@ Light mode exclusively. Built on **Tailwind CSS v4** (`@theme inline`) and **sha
 
 ### 1.2 Neutral & Supporting Palette
 
-| Token                        | Name               | HEX       | Primary Purpose                       |
-| ---------------------------- | ------------------ | --------- | ------------------------------------- |
-| `--color-white`              | White              | `#FFFFFF` | Dominant primary background (~75%)    |
-| `--color-soft-aqua`          | Soft Aqua          | `#F4F9F9` | Airy mist tinted section background   |
-| `--color-soft-botanical`     | Soft Botanical     | `#F6F9F0` | Selective botanical-tinted background |
-| `--color-off-white`          | Off White          | `#FAFCFC` | Neutral airy alternative background   |
-| `--color-light-aqua`         | Light Aqua         | `#E4F1F2` | Soft supporting surface and accent    |
-| `--color-muted-slate`        | Muted Slate        | `#4D5E61` | Primary body copy                     |
-| `--color-secondary-text`     | Secondary Text     | `#617275` | Supporting metadata and captions      |
-| `--color-soft-border`        | Soft Border        | `#DCE9EA` | Clean airy dividers and borders       |
-| `--color-interactive-border` | Interactive Border | `#6D8285` | Accessible input/control boundary     |
+| Token                        | Name               | HEX       | Primary Purpose                                       |
+| ---------------------------- | ------------------ | --------- | ----------------------------------------------------- |
+| `--color-white`              | White              | `#FFFFFF` | Dominant primary background (~75%)                    |
+| `--color-soft-aqua`          | Soft Aqua          | `#F4F9F9` | Airy mist tinted section background                   |
+| `--color-soft-botanical`     | Soft Botanical     | `#F6F9F0` | Selective botanical-tinted background                 |
+| `--color-off-white`          | Off White          | `#FAFCFC` | Neutral airy alternative background                   |
+| `--color-light-aqua`         | Light Aqua         | `#E4F1F2` | Soft supporting surface and accent                    |
+| `--color-charcoal`           | Dark Charcoal      | `#23272A` | Neutral heading & primary text ink (15.05:1 vs white) |
+| `--color-muted-slate`        | Muted Slate        | `#4D5E61` | Primary body copy                                     |
+| `--color-secondary-text`     | Secondary Text     | `#617275` | Supporting metadata and captions                      |
+| `--color-soft-border`        | Soft Border        | `#DCE9EA` | Clean airy dividers and borders                       |
+| `--color-interactive-border` | Interactive Border | `#6D8285` | Accessible input/control boundary                     |
 
 ### 1.3 Verified WCAG 2.2 AA Contrast Ratios
 
 | Foreground                   | White `#FFFFFF` |    Soft Aqua `#F4F9F9` | Soft Botanical `#F6F9F0` | Off White `#FAFCFC` |         Light Aqua `#E4F1F2` |
 | ---------------------------- | --------------: | ---------------------: | -----------------------: | ------------------: | ---------------------------: |
+| Dark Charcoal `#23272A`      |         15.05:1 |                14.16:1 |                  14.13:1 |             14.61:1 |                      13.04:1 |
 | Dark Forest `#1F3438`        |         13.07:1 |                12.30:1 |                  12.28:1 |             12.69:1 |                      11.31:1 |
 | Muted Slate `#4D5E61`        |          6.80:1 |                 6.40:1 |                   6.39:1 |              6.60:1 |                       5.88:1 |
 | Secondary Text `#617275`     |          5.03:1 |                 4.74:1 |                   4.73:1 |              4.89:1 | **4.35:1 (fails AA normal)** |
@@ -91,16 +93,18 @@ Both fonts are loaded locally via `next/font/local` in `src/app/layout.tsx` with
 
 ### 2.2 Font Responsibilities & Weights
 
-- **Lora (400 primary, native italic available, `font-synthesis: none`):** Hero display, H1, H2, major H3, editorial statements, large brand messaging.
-- **Figtree (400, 500, 600):** Paragraphs, navigation, buttons, forms, labels, captions, functional headings (H4), supporting information, card-level headings.
+- **Lora (400 primary, upright only — no italic, `font-synthesis: none`):** Hero display, H1, H2, major H3, editorial statements, large brand messaging.
+- **Figtree (400, 500, 600, upright only — no italic):** Paragraphs, navigation, buttons, forms, labels, captions, functional headings (H4), supporting information, card-level headings.
 
-### 2.3 Editorial Emphasis
+### 2.3 Editorial Emphasis & Text Colour Rule
 
-Lora includes a genuine italic font file. Use emphasis purposefully via:
+All typography across EVOLVEU is **strictly upright (no italic)** and uses **dark/black ink or grey tokens only** (`text-dark-forest`, `text-muted-slate`, `text-secondary-text`). Do **not** use coloured accent text (teal, blue, or green) on headings, highlight words, eyebrows, body copy, or links.
 
-- Native italic (`<em>` / `italic`) paired with Soft Coastal Teal (`text-deep-teal`, or `text-deep-teal-hover` on tinted surfaces)
+Establish emphasis purposefully via:
+
 - Deliberate line breaks
-- Scale and editorial composition
+- Scale and contrast between dark ink (`#1F3438`) and neutral grey (`#4D5E61` / `#617275`)
+- Hairline dividers, whitespace, and editorial composition
 
 Keep `font-synthesis: none` so browsers never fabricate faux bold/italic styles.
 

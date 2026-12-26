@@ -9,9 +9,9 @@ import { cn } from "@/lib/utils";
  *
  * Follows Pure Editorial Minimalism:
  * - Full pill shape (`rounded-full`) for primary/secondary/outline/icon actions
- * - Restrained colour palette (Deep Teal primary, Soft Aqua secondary, accessible borders)
+ * - Monochrome charcoal primary (`bg-charcoal text-white`) and neutral slate/border variants
  * - Comfortable 44px default touch target (`h-11`), Figtree 15px (`text-[length:var(--font-size-button)]`)
- * - Clear 2px Deep Teal `:focus-visible` indicator and semantic disabled states
+ * - Clear 2px `:focus-visible` indicator and semantic disabled states
  * - Light-mode only, zero heavy shadows or decorative gradients
  */
 const buttonVariants = cva(
@@ -20,14 +20,14 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "rounded-full bg-primary text-primary-foreground hover:bg-deep-teal-hover active:bg-dark-forest disabled:bg-disabled-surface disabled:text-disabled-text aria-disabled:bg-disabled-surface aria-disabled:text-disabled-text",
+          "rounded-full bg-charcoal text-white hover:bg-charcoal/90 active:bg-charcoal/80 disabled:bg-disabled-surface disabled:text-disabled-text aria-disabled:bg-disabled-surface aria-disabled:text-disabled-text",
         secondary:
-          "rounded-full border border-border bg-secondary text-secondary-foreground hover:border-soft-border hover:bg-light-aqua active:bg-light-aqua/80 disabled:border-border disabled:bg-disabled-surface disabled:text-disabled-text aria-disabled:border-border aria-disabled:bg-disabled-surface aria-disabled:text-disabled-text",
+          "rounded-full border border-border bg-secondary text-charcoal hover:border-interactive-border/60 hover:bg-muted active:bg-border/60 disabled:border-border disabled:bg-disabled-surface disabled:text-disabled-text aria-disabled:border-border aria-disabled:bg-disabled-surface aria-disabled:text-disabled-text",
         outline:
-          "rounded-full border border-interactive-border bg-transparent text-dark-forest hover:border-deep-teal hover:bg-surface-aqua hover:text-deep-teal active:bg-light-aqua/60 disabled:border-border disabled:bg-disabled-surface disabled:text-disabled-text aria-disabled:border-border aria-disabled:bg-disabled-surface aria-disabled:text-disabled-text",
+          "rounded-full border border-charcoal/35 bg-transparent text-charcoal hover:border-charcoal hover:bg-charcoal/5 active:bg-charcoal/10 disabled:border-border disabled:bg-disabled-surface disabled:text-disabled-text aria-disabled:border-border aria-disabled:bg-disabled-surface aria-disabled:text-disabled-text",
         ghost:
-          "rounded-full bg-transparent text-dark-forest hover:bg-surface-aqua hover:text-deep-teal active:bg-light-aqua/60 disabled:bg-transparent disabled:text-disabled-text aria-disabled:bg-transparent aria-disabled:text-disabled-text",
-        link: "rounded-xs bg-transparent px-0 text-deep-teal underline decoration-deep-teal/40 underline-offset-4 hover:text-deep-teal-hover hover:decoration-deep-teal-hover active:text-dark-forest disabled:text-disabled-text disabled:no-underline aria-disabled:text-disabled-text aria-disabled:no-underline",
+          "rounded-full bg-transparent text-charcoal hover:bg-charcoal/5 active:bg-charcoal/10 disabled:bg-transparent disabled:text-disabled-text aria-disabled:bg-transparent aria-disabled:text-disabled-text",
+        link: "rounded-xs bg-transparent px-0 text-charcoal underline decoration-charcoal/35 underline-offset-4 hover:decoration-charcoal active:text-muted-slate disabled:text-disabled-text disabled:no-underline aria-disabled:text-disabled-text aria-disabled:no-underline",
         destructive:
           "rounded-full bg-destructive text-destructive-foreground hover:bg-destructive/90 active:bg-destructive/80 focus-visible:outline-destructive disabled:bg-disabled-surface disabled:text-disabled-text aria-disabled:bg-disabled-surface aria-disabled:text-disabled-text",
       },

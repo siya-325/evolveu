@@ -106,7 +106,7 @@ export function Header() {
             className={cn(
               "flex h-11 items-center gap-0.5 rounded-full border px-2 transition-colors duration-200 xl:gap-1",
               isTransparent
-                ? "border-border/80 bg-white/90 shadow-xs"
+                ? "border-border/80 bg-white/95 shadow-xs"
                 : "border-transparent bg-transparent shadow-none",
             )}
           >
@@ -120,8 +120,8 @@ export function Header() {
                     className={cn(
                       "inline-flex h-full items-center rounded-full px-3 font-body text-[length:var(--font-size-nav)] whitespace-nowrap transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring xl:px-4",
                       active
-                        ? "font-medium text-deep-teal-hover"
-                        : "font-normal text-dark-forest hover:text-deep-teal",
+                        ? "font-medium text-charcoal"
+                        : "font-normal text-muted-slate hover:text-charcoal",
                     )}
                   >
                     {item.label}
@@ -198,8 +198,8 @@ export function Header() {
                           className={cn(
                             "flex min-h-12 items-center justify-between font-body text-[length:var(--font-size-nav)] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
                             active
-                              ? "font-medium text-deep-teal"
-                              : "font-normal text-dark-forest hover:text-deep-teal",
+                              ? "font-medium text-charcoal"
+                              : "font-normal text-muted-slate hover:text-charcoal",
                           )}
                         >
                           <span>{item.label}</span>

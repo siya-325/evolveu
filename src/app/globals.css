@@ -32,6 +32,7 @@
   --color-soft-botanical: var(--color-soft-botanical);
   --color-off-white: var(--color-off-white);
   --color-light-aqua: var(--color-light-aqua);
+  --color-charcoal: var(--color-charcoal);
   --color-muted-slate: var(--color-muted-slate);
   --color-secondary-text: var(--color-secondary-text);
   --color-soft-border: var(--color-soft-border);
@@ -122,6 +123,7 @@
   --color-soft-aqua: #f4f9f9;
   --color-soft-botanical: #f6f9f0;
   --color-off-white: #fafcfc;
+  --color-charcoal: #23272a;
   --color-muted-slate: #4d5e61;
   --color-secondary-text: #617275;
   --color-soft-border: #dce9ea;
@@ -132,7 +134,7 @@
    * 3. Semantic Brand, Surface & Text Tokens
    * ------------------------------------------------------------------------- */
   --background: var(--color-white);
-  --foreground: var(--brand-dark-forest);
+  --foreground: var(--color-charcoal);
 
   --card: var(--color-white);
   --card-foreground: var(--brand-dark-forest);
@@ -152,7 +154,7 @@
   --accent: var(--color-light-aqua);
   --accent-foreground: var(--brand-dark-forest);
 
-  --text-heading: var(--brand-dark-forest);
+  --text-heading: var(--color-charcoal);
   --text-body: var(--color-muted-slate);
   --text-secondary: var(--color-secondary-text);
 

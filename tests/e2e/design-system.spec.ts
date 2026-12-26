@@ -65,7 +65,7 @@ test.describe("Design system foundation", () => {
     });
 
     expect(headingStyles?.fontFamily.toLowerCase()).toContain("lora");
-    expect(headingStyles?.fontWeight).toBe("400");
+    expect(headingStyles?.fontWeight).toBe("500");
     expect(headingStyles?.fontSynthesis).toBe("none");
   });
 
@@ -90,7 +90,7 @@ test.describe("Design system foundation", () => {
     expect(tokens.colorScheme).toBe("light");
     expect(["#fff", "#ffffff"]).toContain(tokens.background.toLowerCase());
     expect(tokens.primary.toLowerCase()).toBe("#357f85");
-    expect(tokens.heading.toLowerCase()).toBe("#1f3438");
+    expect(tokens.heading.toLowerCase()).toBe("#23272a");
     expect(tokens.body.toLowerCase()).toBe("#4d5e61");
     expect(tokens.containerStandard).toBe("85rem");
     expect(tokens.containerWide).toBe("100rem");

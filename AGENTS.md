@@ -27,7 +27,7 @@ Before implementing any UI, read the approved design documentation:
 All development must follow these mandatory rules:
 
 1. Always consult the approved design documentation before implementing UI.
-2. Use **Lora** (variable serif with native italic) for major headings and **Figtree** (400, 500, 600) for supporting typography.
+2. Use **Lora** (variable serif, upright only — no italic) for major headings and **Figtree** (400, 500, 600, upright only) for supporting typography.
 3. Never introduce a new font without explicit approval.
 4. Use semantic design tokens from `src/app/globals.css` instead of arbitrary hardcoded colours.
 5. Use approved container variants (`full`, `wide`, `standard`, `compact`, `reading`) from `src/components/layout/container.tsx`.
@@ -43,6 +43,6 @@ All development must follow these mandatory rules:
 15. Do not implement future design phases (Phase 03 components, Phase 04 imagery, Phase 05 motion, Phase 06 navigation) without explicit instructions.
 16. Report conflicting requirements instead of silently overriding approved decisions.
 17. Keep design documentation (`docs/`) synchronised with any approved changes.
-18. Keep `font-synthesis: none` on heading utilities so Lora always renders its genuine variable weights and native italic file. Use italic emphasis with Soft Coastal Teal colour, scale, and line breaks.
+18. Keep `font-synthesis: none` on heading utilities so Lora always renders its genuine variable weights. **All text site-wide must remain upright (no italics) and strictly dark/black ink or grey (`text-charcoal`, `text-muted-slate`, `text-secondary-text`) — never coloured accent text (teal/blue/green) on headings, eyebrows, body, or links.** Create emphasis through scale, line breaks, spacing, and composition.
 19. Use existing reusable foundations before introducing new abstractions.
 20. Never present fabricated healthcare credentials, claims, or testimonials as factual content.
