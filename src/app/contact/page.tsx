@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { ContactFormSection } from "@/components/sections/contact/contact-form-section";
 import { ContactHero } from "@/components/sections/contact/contact-hero";
 import { createPageMetadata } from "@/lib/metadata";
 
@@ -9,5 +10,10 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function ContactPage() {
-  return <ContactHero />;
+  return (
+    <>
+      <ContactHero />
+      <ContactFormSection />
+    </>
+  );
 }
