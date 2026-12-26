@@ -207,7 +207,7 @@ export function Footer() {
         </div>
       </Container>
 
-      {/* Oversized Brand Logo Watermark (Original Brand Colours) */}
+      {/* Oversized Brand Logo Watermark (Original Brand Colours with Subtle Bottom Fade) */}
       <Container
         variant="wide"
         className="overflow-hidden pt-2 pb-4 sm:pt-3 sm:pb-5 lg:pt-4 lg:pb-6"
@@ -219,6 +219,12 @@ export function Footer() {
           width={2400}
           height={489}
           className="pointer-events-none mx-auto h-auto w-full max-w-full select-none"
+          style={{
+            maskImage:
+              "linear-gradient(to bottom, #000 32%, rgb(0 0 0 / 0.2) 100%)",
+            WebkitMaskImage:
+              "linear-gradient(to bottom, #000 32%, rgb(0 0 0 / 0.2) 100%)",
+          }}
         />
       </Container>
 
