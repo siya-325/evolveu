@@ -51,13 +51,12 @@ export function Header() {
 
       if (currentY <= 80) {
         setIsVisible(true);
+        lastScrollYRef.current = currentY;
       } else if (delta > 6) {
         setIsVisible(false);
-      } else if (delta < -6) {
+        lastScrollYRef.current = currentY;
+      } else if (delta < -2) {
         setIsVisible(true);
-      }
-
-      if (Math.abs(delta) > 6 || currentY <= 80) {
         lastScrollYRef.current = currentY;
       }
     };
@@ -65,14 +64,14 @@ export function Header() {
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [pathname]);
 
   const mobileLinks = [...navigation.primary, ...navigation.secondary];
 
   return (
     <header
       className={cn(
-        "top-0 right-0 left-0 z-40 border-b transition-[transform,background-color,border-color] duration-300 ease-out focus-within:translate-y-0",
+        "top-0 right-0 left-0 z-40 border-b transition-[translate,background-color,border-color] duration-300 ease-out has-[:focus-visible]:translate-y-0",
         isHome ? "fixed" : "sticky",
         isTransparent
           ? "border-transparent bg-transparent"

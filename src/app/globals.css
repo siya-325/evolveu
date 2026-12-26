@@ -23,6 +23,7 @@
   /* Raw brand palette utilities */
   --color-brand-blue: var(--brand-blue);
   --color-brand-green: var(--brand-green);
+  --color-brand-green-accent: var(--brand-green-accent);
   --color-deep-teal: var(--brand-deep-teal);
   --color-deep-teal-hover: var(--brand-deep-teal-hover);
   --color-dark-forest: var(--brand-dark-forest);
@@ -112,6 +113,7 @@
    * ------------------------------------------------------------------------- */
   --brand-blue: #50a1a5;
   --brand-green: #a4ce3a;
+  --brand-green-accent: #6d8f2f;
   --brand-deep-teal: #357f85;
   --brand-deep-teal-hover: #2b696e;
   --brand-dark-forest: #1f3438;

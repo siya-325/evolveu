@@ -16,6 +16,7 @@ Light mode exclusively. Built on **Tailwind CSS v4** (`@theme inline`) and **sha
 | ------------------------- | ----------------- | --------- | -------------------------------------------------------------------------------------- |
 | `--brand-blue`            | Evolve Blue       | `#50A1A5` | Decorative accent only (3.01:1 vs white). Do not use for normal text or white buttons. |
 | `--brand-green`           | Evolve Green      | `#A4CE3A` | Secondary decorative accent (~2%, 1.83:1 vs white). Never use with white text.         |
+| `--brand-green-accent`    | Botanical Leaf    | `#6D8F2F` | Deeper muted leaf-green decorative accent (3.74:1 vs white, 3.63:1 vs Off White).      |
 | `--brand-deep-teal`       | Soft Coastal Teal | `#357F85` | Functional primary colour (4.64:1 vs white). Use `#2B696E` for small text on tints.    |
 | `--brand-deep-teal-hover` | Deep Teal Hover   | `#2B696E` | Interactive hover & small text on tinted surfaces (5.42:1–6.27:1 AA everywhere).       |
 | `--brand-dark-forest`     | Dark Forest       | `#1F3438` | Crisp deep slate heading ink (13.07:1 vs white).                                       |

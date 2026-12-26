@@ -61,7 +61,7 @@ export function Footer() {
   ].filter((item) => item.href.trim().length > 0);
 
   return (
-    <footer className="border-t border-border bg-background">
+    <footer className="bg-background">
       {/* Upper Editorial Columns */}
       <Container className="pt-12 pb-4 lg:pt-14 lg:pb-6">
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[1.25fr_0.75fr_0.75fr_1.25fr] lg:gap-10">
@@ -207,7 +207,7 @@ export function Footer() {
         </div>
       </Container>
 
-      {/* Oversized Brand Logo Watermark (Grounded Deep-Charcoal Editorial Anchor) */}
+      {/* Oversized Brand Logo Watermark (Original Brand Colours) */}
       <Container
         variant="wide"
         className="overflow-hidden pt-2 pb-4 sm:pt-3 sm:pb-5 lg:pt-4 lg:pb-6"
@@ -218,7 +218,7 @@ export function Footer() {
           alt=""
           width={2400}
           height={489}
-          className="pointer-events-none mx-auto h-auto w-full max-w-full opacity-50 grayscale select-none"
+          className="pointer-events-none mx-auto h-auto w-full max-w-full select-none"
         />
       </Container>
 

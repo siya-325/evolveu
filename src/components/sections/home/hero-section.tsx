@@ -21,20 +21,6 @@ export function HeroSection() {
         className="pointer-events-none object-cover object-[74%_0%] select-none sm:object-[72%_0%] lg:object-[70%_0%]"
       />
 
-      {/* Ambient white wash on mobile/tablet only — keeps desktop curtains crisp */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-white/70 sm:bg-white/45 lg:hidden"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white/80 via-white/35 to-transparent lg:hidden"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/30 to-transparent"
-      />
-
       {/* Foreground Editorial Lockup */}
       <Container className="relative z-10">
         <div className="max-w-[34rem] lg:max-w-[38rem]">
