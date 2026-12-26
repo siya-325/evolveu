@@ -30,6 +30,11 @@ function isActiveRoute(pathname: string, href: string): boolean {
   return normalizedPath === normalizedHref;
 }
 
+function hasTransparentHeroRoute(pathname: string): boolean {
+  const normalizedPath = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  return normalizedPath === "/" || normalizedPath === "/areas-of-care/";
+}
+
 export function Header() {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -37,8 +42,8 @@ export function Header() {
   const [isVisible, setIsVisible] = useState(true);
   const lastScrollYRef = useRef(0);
 
-  const isHome = pathname === "/";
-  const isTransparent = isHome && !isScrolled;
+  const hasTransparentHero = hasTransparentHeroRoute(pathname);
+  const isTransparent = hasTransparentHero && !isScrolled;
 
   useEffect(() => {
     lastScrollYRef.current = Math.max(0, window.scrollY);
@@ -72,7 +77,7 @@ export function Header() {
     <header
       className={cn(
         "top-0 right-0 left-0 z-40 transition-[translate,background-color] duration-300 ease-out has-[:focus-visible]:translate-y-0",
-        isHome ? "fixed" : "sticky",
+        hasTransparentHero ? "fixed" : "sticky",
         isTransparent ? "bg-transparent" : "bg-background",
         isVisible || mobileMenuOpen ? "translate-y-0" : "-translate-y-full",
       )}

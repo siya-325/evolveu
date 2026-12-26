@@ -14,9 +14,16 @@ export interface NavigationConfig {
 export interface ServiceItem {
   readonly id: string;
   readonly slug: string;
+  readonly index?: string;
   readonly title: string;
+  readonly tagline?: string;
   readonly summary: string;
   readonly category?: string;
+  readonly imageSrc?: string;
+  readonly imageAlt?: string;
+  readonly focusAreas?: readonly string[];
+  readonly ctaLabel?: string;
+  readonly ctaHref?: string;
 }
 
 export interface LifeStageItem {

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 
+import { AreasOfCareDisciplinesSection } from "@/components/sections/areas-of-care/areas-of-care-disciplines-section";
+import { AreasOfCareHero } from "@/components/sections/areas-of-care/areas-of-care-hero";
 import {
   FaqSection,
   type FaqEntry,
 } from "@/components/sections/home/faq-section";
 import { FinalCtaSection } from "@/components/sections/home/final-cta-section";
-import { PageHero } from "@/components/sections/shared/page-hero";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createPageMetadata({
@@ -47,12 +48,8 @@ const areasOfCareFaqs: readonly FaqEntry[] = [
 export default function AreasOfCarePage() {
   return (
     <>
-      <PageHero
-        eyebrow="Areas of Care"
-        headingLines={["Four disciplines.", "One connected view."]}
-        description="Nutrition, physical wellness, medical care, and mental and emotional wellbeing brought together around the whole woman."
-        secondaryCta={{ label: "Our approach", href: "/our-approach/" }}
-      />
+      <AreasOfCareHero />
+      <AreasOfCareDisciplinesSection />
       <FaqSection
         items={areasOfCareFaqs}
         intro="A few common questions about how EVOLVEU's four disciplines come together."
